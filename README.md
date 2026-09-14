@@ -5,12 +5,14 @@
 <h1 align="center">xiao 雪 · Liliane</h1>
 
 <p align="center">
-  用小白视角探索 AI<br/>
+  文科生转行 AI，用文科视角理解问题，也把问题做成工具。<br/>
   <em>自己每天都在用的工具，才开源。</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/Liliane0310?tab=repositories">仓库</a>
+  ·
+  <a href="https://github.com/Liliane0310/qiuzhao-application-workbench">秋招工作台</a>
   ·
   <a href="https://github.com/Liliane0310/jietu">截图工坊</a>
   ·
@@ -21,20 +23,23 @@
 
 ---
 
-做工具的人，最清楚痛点在哪。
+你好，我是小雪。文科背景，现在在做 AI 应用和 Agent 工作流。
 
-我不太写「展示用」的项目。仓库里的东西，基本都是我自己高频在用的：截图、给 AI 喂上下文、把文章编成小红书图文、按 JD 改简历。全部开源，本地就能跑。
+我不太写「展示用」的项目，更习惯从每天遇到的问题开始：怎么更顺手地截图、把上下文交给 AI、把长文章编成图文、针对 JD 调整简历，以及把秋招投递进度理清楚。
+
+这些工具会先服务我自己的工作和学习。确认真的有用之后，我会把它们整理、脱敏、补好说明，再开源出来。文科训练让我更在意表达、使用感受和真实场景；转向 AI 后，我在学着把这些判断做成可以反复使用的产品和流程。
 
 ## 现在在用的
 
-浏览器插件，自己装、自己改、自己离不开。
+这些工具我自己还在用，也会继续改。
 
 | 仓库 | 一句话 | 你拿来干什么 |
 | --- | --- | --- |
+| [**qiuzhao-application-workbench** · 秋招投递工作台](https://github.com/Liliane0310/qiuzhao-application-workbench) | 本地优先的求职投递管理工具 | 管岗位、进度和面试安排，支持 JSON 备份与可选 Notion 同步 |
 | [**jietu** · 截图工坊](https://github.com/Liliane0310/jietu) | 本地优先的 Chrome 截图与标注 | 元素 / 框选 / 整页截图，红框箭头马赛克，OCR、翻译、识图、智能遮挡 |
 | [**pickpaw**](https://github.com/Liliane0310/pickpaw) | 点一下页面元素，复制带上下文的提示词 | 喂给 AI 改样式、复刻灵感站、一次改多处，不再靠「猜你指哪」 |
 
-两个都是开发者模式本地加载，没有后台上传。AI 功能自己接 API 即可。
+jietu 和 pickpaw 都是开发者模式本地加载的浏览器插件；秋招工作台直接打开 `index.html` 就能用。数据默认留在本地，需要 AI 或 Notion 的功能时再由使用者自己配置。
 
 ## 给 Agent 用的 Skills
 
@@ -57,14 +62,14 @@
 
 ## 怎么看这些仓库
 
-- 想立刻上手：先看 [jietu](https://github.com/Liliane0310/jietu) 和 [pickpaw](https://github.com/Liliane0310/pickpaw)，README 里有加载步骤。
-- 想看被用得最多的： [Resume-Optimizer](https://github.com/Liliane0310/Resume-Optimizer)。
-- 想看内容生产： [pageweave](https://github.com/Liliane0310/pageweave) / [tuwen-craft](https://github.com/Liliane0310/tuwen-craft)。
+- 正在准备求职：先看 [秋招投递工作台](https://github.com/Liliane0310/qiuzhao-application-workbench) 和 [Resume-Optimizer](https://github.com/Liliane0310/Resume-Optimizer)。
+- 想让网页和 AI 配合得更顺手：看 [jietu](https://github.com/Liliane0310/jietu) 和 [pickpaw](https://github.com/Liliane0310/pickpaw)。
+- 想做内容：看 [pageweave](https://github.com/Liliane0310/pageweave) / [tuwen-craft](https://github.com/Liliane0310/tuwen-craft)。
 
-有 bug 直接开 issue，我都会看。觉得有用就点个 Star。
+这些仓库更像一套持续使用、持续修正的个人工具箱。README 会尽量写清楚它解决什么问题、怎么运行。如果你也遇到类似的问题，可以直接使用、提 issue，或者按自己的习惯改。
 
 ---
 
 <p align="center">
-  <sub>xiao 雪 · Liliane　·　工具该让日常更顺畅，而不是更复杂</sub>
+  <sub>xiao 雪 · Liliane　·　文科生转行 AI，把真实问题做成能用的工具</sub>
 </p>
