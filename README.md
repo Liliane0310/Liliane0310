@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/269120455?v=4" width="88" height="88" alt="Liliane" />
 </p>
 
-<h1 align="center">xiao 雪 · Liliane</h1>
+<h1 align="center">xiao雪 · Liliane</h1>
 
 <p align="center">
   文科生转行 AI，用文科视角理解问题，也把问题做成工具。<br/>
@@ -23,7 +23,7 @@
 
 ---
 
-你好，我是小雪。文科背景，现在在做 AI 应用和 Agent 工作流。
+你好，我是 xiao雪，英文名 Liliane。文科背景，现在在做 AI 应用和 Agent 工作流。
 
 我不太写「展示用」的项目，更习惯从每天遇到的问题开始：怎么更顺手地截图、把上下文交给 AI、把长文章编成图文、针对 JD 调整简历，以及把秋招投递进度理清楚。
 
@@ -71,5 +71,5 @@ jietu 和 pickpaw 都是开发者模式本地加载的浏览器插件；秋招�
 ---
 
 <p align="center">
-  <sub>xiao 雪 · Liliane　·　文科生转行 AI，把真实问题做成能用的工具</sub>
+  <sub>xiao雪 · Liliane　·　文科生转行 AI，把真实问题做成能用的工具</sub>
 </p>
