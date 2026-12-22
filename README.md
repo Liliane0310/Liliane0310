@@ -2,9 +2,9 @@
   <img src="./assets/liliane.jpg" width="100%" alt="Liliane · xiao雪，文科生转行 AI" />
 </p>
 
-我是 xiao雪，做 AI 应用和 Agent 工作流。**自己每天都在用的工具，才开源。**
+你好，我是 **xiao雪（Liliane）**，现在在上海负责 **Token 业务**。
 
-让 AI「把这个按钮往左挪一点」，最费劲的是说清楚「这个」。我做了 [Pickpaw](https://github.com/Liliane0310/pickpaw)，点一下就能复制按钮的样式和上下文。
+这里分享我自己做的工具，从改简历、排图文，到看视频学英语。
 
 <p align="center">
   <a href="https://github.com/Liliane0310/Resume-Optimizer"><picture><source media="(max-width: 695px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/resume-small.png" /><img width="49%" src="./assets/resume.png" alt="Resume Optimizer · 对照岗位要求，改好一页简历" /></picture></a>
