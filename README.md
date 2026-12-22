@@ -6,6 +6,8 @@
 
 这里分享我自己做的工具，从改简历、排图文，到看视频学英语。
 
+**联系我**　[lianxue0310@gmail.com](mailto:lianxue0310@gmail.com)
+
 <p align="center">
   <a href="https://github.com/Liliane0310/Resume-Optimizer"><picture><source media="(max-width: 695px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/resume-small.png" /><img width="49%" src="./assets/resume.png" alt="Resume Optimizer · 对照岗位要求，改好一页简历" /></picture></a>
   <a href="https://github.com/Liliane0310/pageweave"><picture><source media="(max-width: 695px), (min-width: 768px) and (max-width: 1060px)" srcset="./assets/pageweave-small.png" /><img width="49%" src="./assets/pageweave.png" alt="Pageweave · 把长文排成小红书图文" /></picture></a>
